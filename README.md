@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏙️ Street Collection - Landing Page
 
-## Getting Started
+Una landing page moderna y atractiva para una marca de ropa urbana, construida con Next.js 15 y Tailwind CSS.
 
-First, run the development server:
+## ✨ Características
 
+- **Hero Section**: Diseño visual impactante con gradientes y animaciones
+- **Productos Destacados**: Grid responsivo con productos y descuentos
+- **Promociones**: Sección de ofertas especiales con diseño atractivo
+- **Newsletter**: Sistema de suscripción con validación de email
+- **Footer**: Enlaces útiles y redes sociales
+- **Diseño Responsivo**: Optimizado para todos los dispositivos
+- **Animaciones**: Efectos hover y transiciones suaves
+
+## 🚀 Tecnologías Utilizadas
+
+- **Next.js 15** - Framework de React
+- **TypeScript** - Tipado estático
+- **Tailwind CSS** - Framework de CSS
+- **React 19** - Biblioteca de UI
+
+## 📦 Instalación
+
+1. Clona el repositorio:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <url-del-repositorio>
+cd landingmodeltwo
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Instala las dependencias:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Ejecuta el servidor de desarrollo:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Abre [http://localhost:3000](http://localhost:3000) en tu navegador
 
-## Learn More
+## 🎨 Estructura del Proyecto
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/
+│   ├── components/
+│   │   ├── Hero.tsx              # Sección principal
+│   │   ├── ProductosDestacados.tsx # Grid de productos
+│   │   ├── Promociones.tsx       # Ofertas especiales
+│   │   ├── Newsletter.tsx        # Suscripción
+│   │   └── Footer.tsx            # Pie de página
+│   ├── App.tsx                   # Componente principal
+│   ├── page.tsx                  # Página de inicio
+│   ├── layout.tsx                # Layout principal
+│   └── globals.css               # Estilos globales
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Funcionalidades
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Hero Section
+- Diseño full-screen con gradientes
+- Texto animado y botones de acción
+- Indicador de scroll animado
 
-## Deploy on Vercel
+### Productos Destacados
+- Grid responsivo de productos
+- Badges de descuento
+- Efectos hover interactivos
+- Imágenes de productos de Unsplash
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Promociones
+- Tarjetas de ofertas especiales
+- Gradientes personalizados
+- Botones de acción llamativos
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Newsletter
+- Formulario de suscripción funcional
+- Validación de email
+- Mensaje de confirmación
+- Información de beneficios
+
+## 🎨 Personalización
+
+Puedes personalizar fácilmente:
+- Colores en las clases de Tailwind
+- Imágenes de productos en `ProductosDestacados.tsx`
+- Textos y contenido en cada componente
+- Estilos en `globals.css`
+
+## 📱 Responsive Design
+
+La landing page está optimizada para:
+- 📱 Móviles (320px+)
+- 📱 Tablets (768px+)
+- 💻 Desktop (1024px+)
+- 🖥️ Pantallas grandes (1280px+)
+
+## 🚀 Despliegue
+
+Para desplegar en Vercel:
+
+```bash
+npm run build
+```
+
+Luego conecta tu repositorio con Vercel para un despliegue automático.
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT.
